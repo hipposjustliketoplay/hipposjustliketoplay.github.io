@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Hippos · Tratto</title>
+  <g fill="none" stroke="#007b85" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 63V52q0-12 6-21a12 12 0 1 1 15-14q22-10 44 0a12 12 0 1 1 15 14q6 9 6 21v11"/>
+    <path d="M64 54C28 54 8 64 8 86c0 13 9 20 22 20 12 0 22-4 34-4s22 4 34 4c13 0 22-7 22-20 0-22-20-32-56-32Z"/>
+    <path d="M30 106v7a6 6 0 0 0 6 6h6a6 6 0 0 0 6-6v-8m32 0v8a6 6 0 0 0 6 6h6a6 6 0 0 0 6-6v-7"/>
+    <path d="m43 74 3 7m39-7-3 7" stroke-width="10"/>
+  </g>
+  <g fill="#007b85">
+    <circle cx="45" cy="36" r="5.5"/>
+    <circle cx="83" cy="36" r="5.5"/>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Hippos · Ametista 07 · Grafite</title>
+  <defs>
+    <path id="head" d="M17 56C17 46.64 19.235 38.62 23.22 32.091A13 13 0 1 1 42.066 16.159C48.526 13.422 55.952 12 64 12S79.474 13.422 85.934 16.159A13 13 0 1 1 104.78 32.091C108.765 38.62 111 46.64 111 56c0 3 2 6 4 9 5 7 8 15 8 23 0 14-9 24-23 27-9 2-23 3-36 3s-27-1-36-3C14 112 5 102 5 88c0-8 3-16 8-23 2-3 4-6 4-9Z"/>
+    <radialGradient id="sheen" cx=".28" cy=".1" r=".95">
+      <stop stop-color="#fff" stop-opacity=".18"/>
+      <stop offset=".62" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#190b2b" stop-opacity=".16"/>
+    </radialGradient>
+    <linearGradient id="coat" x1=".3" y1="0" x2=".6" y2="1">
+      <stop offset="0%" stop-color="#876d9a"/>
+      <stop offset="50%" stop-color="#544067"/>
+      <stop offset="100%" stop-color="#2a233e"/>
+    </linearGradient>
+    <linearGradient id="muzzle" x1=".3" y1="0" x2=".6" y2="1">
+      <stop offset="0%" stop-color="#887498"/>
+      <stop offset="50%" stop-color="#685578"/>
+      <stop offset="100%" stop-color="#493c5b"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <use href="#head" fill="url(#coat)"/>
+  <use href="#head" fill="url(#sheen)"/>
+  <g fill="#fffaf4">
+    <rect x="31" y="91" width="16" height="19" rx="4"/>
+    <rect x="81" y="91" width="16" height="19" rx="4"/>
+  </g>
+  <path fill="url(#muzzle)" d="M14 86c0-21 21-30 50-30s50 9 50 30c0 11-7 16-18 16-12 0-19-3-32-3s-20 3-32 3c-11 0-18-5-18-16Z"/>
+  <use href="#head" opacity=".14" filter="url(#grain)"/>
+  <g fill="#ebddff">
+    <ellipse cx="46" cy="74" rx="6" ry="8" transform="rotate(-24 46 74)"/>
+    <ellipse cx="82" cy="74" rx="6" ry="8" transform="rotate(24 82 74)"/>
+  </g>
+  <g fill="#e8faff"><circle cx="43" cy="43" r="6"/><circle cx="85" cy="43" r="6"/></g>
+</svg>

@@ -4,32 +4,37 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Privacy Policy - 3D Time Zones</title>
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="icon" href="/assets/images/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/menu.js" defer></script>
 </head>
 <body>
-	<header class="site-header">
-		<div class="header-inner">
-			<a class="brand" href="/index.html">
-				<img src="/assets/images/logo.svg" alt="Hippos Just Like to Play logo">
-				<span>HIPPOS JUST LIKE TO PLAY</span>
-			</a>
-			<nav class="site-nav" aria-label="Main navigation">
-			<input type="checkbox" id="nav-toggle" class="nav-toggle">
-			<label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu"><span></span></label>
-			<ul>
-				<li><a href="/index.html">Home</a></li>
-				<li><a href="/3d-time-zones/index.html" class="active">3D Time Zones</a></li>
-				<li><a href="/offline-crosswords/index.html">Classic Crossword Puzzles</a></li>
-			</ul>
-			</nav>
-		</div>
-	</header>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/index.html">
+        <img src="/assets/images/logo.svg" width="48" height="48" alt="">
+        <span>Hippos Just Like to Play</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a class="home-link" href="/index.html">Home</a>
+        <details class="app-menu">
+          <summary>Apps <svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#chevron"/></svg></summary>
+          <div class="app-links">
+            <a href="/3d-time-zones/index.html">
+              <img src="/assets/images/3dtz-icon.png" width="38" height="38" alt="">3D Time Zones
+            </a>
+            <a href="/offline-crosswords/index.html">
+              <img src="/assets/images/cws-icon.png" width="38" height="38" alt="">Classic Crosswords
+            </a>
+          </div>
+        </details>
+      </nav>
+    </div>
+  </header>
 
-	<main>
-		<div class="main-inner">
+  <main class="wrap privacy">
+    <a class="back" href="/3d-time-zones/index.html"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#arrow"/></svg> 3D Time Zones</a>
 		<section class="privacy_container">
 
 			<h1>Privacy Policy for 3D Time Zones</h1>
@@ -89,21 +94,20 @@
 
 			<h2>10. Contact</h2>
 			<p>If you have any questions or concerns about this privacy policy, or if you believe the App is not complying with this policy, you can contact us at:</p>
-			<p><strong>Email:</strong> hipposjustliketoplay@gmail.com</p>
+			<p><strong>Email:</strong> hipposjustliketoplay at gmail.com</p>
 
 			<hr>
 			<p>By using the App, you acknowledge that you have read and understood this Privacy Policy.</p>
 
 
 		</section>
-		</div>
-	</main>
+  </main>
 
-	<footer class="site-footer">
-		<div class="footer-inner">
-			<p>© 2026 Paolo Marrone</p>
-			<p>Contact: <strong>hipposjustliketoplay at gmail</strong></p>
-		</div>
-	</footer>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Paolo Marrone</p>
+      <p class="email"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg>hipposjustliketoplay at gmail.com</p>
+    </div>
+  </footer>
 </body>
 </html>

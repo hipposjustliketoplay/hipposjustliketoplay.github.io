@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Hippos · Laguna</title>
+  <circle cx="88" cy="37" r="29" fill="#f6bd42"/>
+  <g fill="#006773">
+    <circle cx="28" cy="44" r="10"/>
+    <circle cx="100" cy="44" r="10"/>
+    <path d="M14 90V75c0-23 15-41 31-41 8 0 11 5 19 5s11-5 19-5c16 0 31 18 31 41v15Z"/>
+  </g>
+  <g fill="#fffae9">
+    <circle cx="42" cy="54" r="5"/>
+    <circle cx="86" cy="54" r="5"/>
+  </g>
+  <path fill="#4fc0bc" d="M10 93c0-21 18-32 34-32 8 0 13 3 20 3s12-3 20-3c16 0 34 11 34 32-8 0-15 5-24 5-13 0-17-6-30-6s-17 6-30 6c-9 0-16-5-24-5Z"/>
+  <g fill="#006773">
+    <ellipse cx="43" cy="76" rx="5" ry="7" transform="rotate(-27 43 76)"/>
+    <ellipse cx="85" cy="76" rx="5" ry="7" transform="rotate(27 85 76)"/>
+    <path d="M4 88c15 0 18 6 30 6s16-6 30-6 18 6 30 6 15-6 30-6a4 4 0 0 1 0 8c-13 0-17 6-30 6s-18-6-30-6-17 6-30 6-17-6-30-6a4 4 0 0 1 0-8Z"/>
+  </g>
+  <path fill="none" stroke="#159da8" stroke-linecap="round" stroke-width="7" d="M28 112c15 3 22-6 36-6s21 9 36 6"/>
+</svg>

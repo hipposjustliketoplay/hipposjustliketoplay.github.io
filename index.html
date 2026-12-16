@@ -4,63 +4,76 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hippos Just Like to Play</title>
-  <meta name="description" content="Hippos Just Like to Play builds useful and playful mobile apps.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Explore 3D Time Zones and Classic Crosswords, independent apps for iPhone and Android by Paolo Marrone.">
+  <link rel="icon" href="/assets/images/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/menu.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <div class="header-inner">
+    <div class="wrap header-inner">
       <a class="brand" href="/index.html">
-        <img src="/assets/images/logo.svg" alt="Hippos Just Like to Play logo">
-        <span>HIPPOS JUST LIKE TO PLAY</span>
+        <img src="/assets/images/logo.svg" width="48" height="48" alt="">
+        <span>Hippos Just Like to Play</span>
       </a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <input type="checkbox" id="nav-toggle" class="nav-toggle">
-        <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu"><span></span></label>
-        <ul>
-          <li><a href="/index.html" class="active">Home</a></li>
-          <li><a href="/3d-time-zones/index.html">3D Time Zones</a></li>
-          <li><a href="/offline-crosswords/index.html">Classic Crossword Puzzles</a></li>
-        </ul>
+      <nav aria-label="Main navigation">
+        <a class="home-link" href="/index.html" aria-current="page">Home</a>
+        <details class="app-menu">
+          <summary>Apps <svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#chevron"/></svg></summary>
+          <div class="app-links">
+            <a href="/3d-time-zones/index.html">
+              <img src="/assets/images/3dtz-icon.png" width="38" height="38" alt="">3D Time Zones
+            </a>
+            <a href="/offline-crosswords/index.html">
+              <img src="/assets/images/cws-icon.png" width="38" height="38" alt="">Classic Crosswords
+            </a>
+          </div>
+        </details>
       </nav>
     </div>
   </header>
 
   <main>
-    <div class="main-inner">
-      <section class="hero">
-        <h1>Useful tools and brain games.</h1>
-        <p>Hippos Just Like to Play is where I publish focused mobile apps: practical tools for everyday use and playful experiences for your brain.</p>
-      </section>
+    <section class="lake">
+      <div class="wrap intro">
+        <div class="intro-copy">
+          <h1>Everyday tools.<br><span>Timeless puzzles.</span></h1>
+          <p>Independent apps for iPhone and Android, made in Italy by Paolo Marrone.</p>
+          <a class="button explore" href="#apps">Explore apps <svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
 
-      <h2 class="section-title">Published Apps</h2>
-      <p class="section-lead">Simple, fast, and built to work offline whenever possible.</p>
-
-      <section class="app-grid" aria-label="App list">
-        <article class="card">
-          <img class="card-icon" src="/assets/images/3dtz-icon.png" alt="3D Time Zones app icon">
-          <h3>3D Time Zones</h3>
-          <p>Visualize global time with a 3D map and quickly compare cities when you work across time zones.</p>
-          <a class="button" href="/3d-time-zones/index.html">Open app page</a>
-        </article>
-
-        <article class="card">
-          <img class="card-icon" src="/assets/images/cws-icon.png" alt="Classic Crossword Puzzles app icon">
-          <h3>Classic Crossword Puzzles</h3>
-          <p>Quick crossword sessions with no network dependency, designed for travel, commutes, and short breaks.</p>
-          <a class="button" href="/offline-crosswords/index.html">Open app page</a>
-        </article>
-      </section>
-    </div>
+    <section class="wrap collection" id="apps" aria-labelledby="apps-title">
+      <h2 id="apps-title">Our apps</h2>
+      <div class="app-grid">
+        <a class="app-card time-zones" href="/3d-time-zones/index.html">
+          <div class="card-copy">
+            <span class="category">Utility</span>
+            <h3>3D Time Zones</h3>
+            <p>Compare local times around the world on a 3D globe.</p>
+            <span class="button">View app <svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#arrow"/></svg></span>
+          </div>
+          <img src="/assets/images/3dtz-icon.png" width="512" height="512" alt="">
+        </a>
+        <a class="app-card crosswords" href="/offline-crosswords/index.html">
+          <div class="card-copy">
+            <span class="category">Word game</span>
+            <h3>Classic Crosswords</h3>
+            <p>Play offline, no account needed. On Android, choose from 350 English crosswords and 350 in Italian.</p>
+            <span class="button">View app <svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#arrow"/></svg></span>
+          </div>
+          <img src="/assets/images/cws-icon.png" width="512" height="512" alt="">
+        </a>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
-      <p>© 2026 Paolo Marrone</p>
-      <p>Contact: <strong>hipposjustliketoplay at gmail</strong></p>
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Paolo Marrone</p>
+      <p class="email"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg>hipposjustliketoplay at gmail.com</p>
     </div>
   </footer>
 </body>

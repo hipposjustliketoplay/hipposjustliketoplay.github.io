@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Hippos · Ametista 04 · Malva</title>
+  <g fill="#a467ae">
+    <circle cx="30" cy="21" r="13"/>
+    <circle cx="98" cy="21" r="13"/>
+    <path d="M17 56C17 28 37 12 64 12s47 16 47 44c0 3 2 6 4 9 5 7 8 15 8 23 0 14-9 24-23 27-9 2-23 3-36 3s-27-1-36-3C14 112 5 102 5 88c0-8 3-16 8-23 2-3 4-6 4-9Z"/>
+  </g>
+  <g fill="#fffaf4">
+    <rect x="31" y="91" width="16" height="19" rx="4"/>
+    <rect x="81" y="91" width="16" height="19" rx="4"/>
+  </g>
+  <path fill="#ffc6bb" d="M14 86c0-21 21-30 50-30s50 9 50 30c0 11-7 16-18 16-12 0-19-3-32-3s-20 3-32 3c-11 0-18-5-18-16Z"/>
+  <g fill="#622651">
+    <ellipse cx="46" cy="74" rx="6" ry="8" transform="rotate(-24 46 74)"/>
+    <ellipse cx="82" cy="74" rx="6" ry="8" transform="rotate(24 82 74)"/>
+  </g>
+  <g fill="#371d45"><circle cx="43" cy="43" r="6"/><circle cx="85" cy="43" r="6"/></g>
+</svg>
