@@ -360,7 +360,7 @@ details[open] summary .icon {
   transform: rotate(180deg);
 }
 
-.back:hover, .policy-link:hover {
+.back:hover, .policy-link:hover, .web-link:hover {
   text-decoration: underline;
 }
 
@@ -419,6 +419,15 @@ details[open] summary .icon {
 .stores small, .next-app small {
   display: block;
   font: 700 .75rem/1.2 var(--body);
+}
+
+.web-link {
+  margin-top: 16px;
+  color: var(--link);
+}
+
+.web-link .icon {
+  transform: rotate(-45deg);
 }
 
 .preview {
